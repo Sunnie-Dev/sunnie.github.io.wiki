@@ -5,6 +5,7 @@
 * [After Effects](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
 # 3d Animation
 * [Character Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Character-Models)
+* [Rigged Models](https://youtu.be/rfoSVL-ftB4)
 # Social Media
 * [Vector Art](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
 * [Painting](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Painting)
