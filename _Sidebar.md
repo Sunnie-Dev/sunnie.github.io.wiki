@@ -12,6 +12,6 @@
 ## Code Samples
 * [Java](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Java)
 * [C#](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/C#)
-* [Test Cases](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Testing)
+* [Test Cases](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Test-Cases)
 ## Software Engineering
 
