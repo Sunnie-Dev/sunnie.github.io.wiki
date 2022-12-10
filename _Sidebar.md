@@ -1,17 +1,17 @@
 # Writing Samples 
-[Technology](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Technology-Writing-Samples)
-[ Grants]https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects
+* [Technology](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Technology-Writing-Samples)
+* [ Grants](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
 # Animation Samples
-[After Effects](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
-[3d Animation]
-[Character Models]https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Character-Models)
+* [After Effects](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
+# 3d Animation
+* [Character Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Character-Models)
 # Social Media
-[Vector Art]https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
-[Painting]https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Painting)
+* [Vector Art](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
+* [Painting](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Painting)
 # I.T. Dev
 ## Code Samples
-[Java]
-[C#]
-[Testing]
+* [Java](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Java)
+* [C#](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/C#)
+* [Testing](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Testing)
 ## Software Engineering
 
