@@ -1,6 +1,6 @@
-# Welcome to My Portfolio#
-## About Me##
-I am an EnTech major who combines Art and Science in wonderful ways.  I am a Software Engineer with diplomas in Computer Science and Technology, ECommerce. An AS in Game Art and Animation and a certificate in computer repair. My interests lie in building solutions in Technologies and the Arts" Why have one when you can have two? ART=SCIENCE
+# Welcome to My Portfolio
+## About Me
+I am an EnTech major who combines Art and Science in wonderful ways.  I am a Software Engineer with diplomas in Computer Science and Technology, ECommerce. An AS in Game Art and Animation and a certificate in computer repair. My interests lie in building solutions in Technologies and the Arts. Why have one when you can have two? ART=SCIENCE
 
 Here you will find  sample articles, technical writing grant writing, art samples, film and animations. 
 
