@@ -1,6 +1,7 @@
-Logos
+# Logos
 ![IMG_0299](https://user-images.githubusercontent.com/66528314/206874590-ae856c95-f88f-4321-9e4a-3e31640b3fd8.JPG)
 ![IMG_0304](https://user-images.githubusercontent.com/66528314/206874611-c1a37f6f-d38e-4bc6-99de-65dfb956d023.jpg)
+# Instagram Posts
 <img width="779" alt="3A2BC047-BE22-49AB-AEC1-11C6C857EFA3" src="https://user-images.githubusercontent.com/66528314/206874692-0b866b3c-e147-4ec4-9049-b31ad15f7c3e.png">
 <img width="779" alt="6D9176DD-050B-44CC-8BC7-BF863A6B13CF" src="https://user-images.githubusercontent.com/66528314/206874698-e9ee1138-9d47-4a23-b0bf-c805bf9e5540.png">
 <img width="779" alt="29B1ECF1-6A04-462D-A622-B9C3D7DB33F0" src="https://user-images.githubusercontent.com/66528314/206874705-31417393-23c8-425d-ab7b-1e74a1bba0ff.png">
