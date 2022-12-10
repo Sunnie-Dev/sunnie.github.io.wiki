@@ -5,9 +5,9 @@
 ### After Effects
 ### 3D Animation
 # Character Models
-#--- Dev
-# Code Samples
+# I.T. Dev
+## Code Samples
 ### Java
 ### C#
-# Testing
-# Software Engineering
+##  Testing
+##  Software Engineering
