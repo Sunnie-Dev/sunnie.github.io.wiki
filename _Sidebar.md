@@ -5,6 +5,9 @@
 ### After Effects
 ### 3D Animation
 # Character Models
+# Social Media
+### Vector Art
+### Painting
 # I.T. Dev
 ## Code Samples
 ### Java
