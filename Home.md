@@ -4,7 +4,7 @@ I am an EnTech major who combines Art and Science in wonderful ways.  I am a Sof
 
 Here you will find  sample articles, technical writing grant writing, art samples, film and animations. 
 
-I dabble in everything dog, love the environment, live on various community action groups and boards, but nothing is better then creating.
+I am an ideas person. I dabble in everything dog, love the environment, live on various community action groups and boards, but nothing is better then creating.
 
 Please feel free to check out my code on this HUB.
 
