@@ -15,7 +15,7 @@ Ice and Rust ![ice and rust](https://user-images.githubusercontent.com/66528314/
 ## Snape - Lab
 ![Snape-Lab](https://user-images.githubusercontent.com/66528314/206876414-c3de967e-a9a2-46ea-b921-7d135018469f.jpg)
 
-#Furry Friends
+## Furry Friends
 ![furry friends](https://user-images.githubusercontent.com/66528314/206876450-3972835a-69fe-4c68-b63b-ba2741479a88.jpg)
 
 
