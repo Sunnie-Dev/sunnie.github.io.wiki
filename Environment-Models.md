@@ -1,0 +1,7 @@
+* Living Room ![Livign room 3 - Maya](https://user-images.githubusercontent.com/66528314/206886149-699976e1-afd8-410e-ab2e-008bca3758ba.PNG)
+![Livign room 4- Maya](https://user-images.githubusercontent.com/66528314/206886150-e8cc3b80-6f4a-4bdf-a97c-5075837991ae.PNG)
+![Livign room 5- Maya detailed](https://user-images.githubusercontent.com/66528314/206886152-2e46114b-a5ed-4a8b-9863-231f939679a5.PNG)
+![Livign room 5- Maya nok](https://user-images.githubusercontent.com/66528314/206886154-2f33eb34-610a-4a6e-a5a1-6606f07a9fd5.PNG)
+![Living room 1 - Maya](https://user-images.githubusercontent.com/66528314/206886155-5bc07315-c042-4384-887c-7197a35293eb.PNG)
+![Living room 2 - Maya](https://user-images.githubusercontent.com/66528314/206886157-0d764054-3e27-497c-8adb-b1dcf2f5376e.PNG)
+* MedBay Ambient Occulusion![Ambient Occulsion Final 1](https://user-images.githubusercontent.com/66528314/206886218-c68cb8d2-175b-429b-bc2e-55c8b87e8f01.png)
