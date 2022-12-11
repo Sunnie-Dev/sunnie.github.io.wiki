@@ -1,1 +1,1 @@
-* [Mindfull Mediation](https://youtu.be/3VxcQaJn41g)
+* [Mindfull Mediation Video](https://youtu.be/3VxcQaJn41g)
