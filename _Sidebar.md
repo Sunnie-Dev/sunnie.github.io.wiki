@@ -19,7 +19,7 @@
 * [C#](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/C#)
 * [Test Cases](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Test-Cases)
 ## Software Engineering
-* [Test Cases](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Test-Cases)
-* [Test Cases](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Algorithms)
-https://github.com/Sunnie-Dev/CM-DevHubRepo/tree/main/LongestPath-MyWay
+* [Architecture](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Architecture)
+* [DS and Algorithms](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Algorithms)
+
 
