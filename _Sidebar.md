@@ -7,7 +7,7 @@
 * [Character Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Character-Models)
 * [Rigged Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Rigged-Models)
 * [Animate and Lip Synch Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Lip-Synch)
-
+* [Environment Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Environment-Models)
 # Social Media
 * [Vector Art](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
 * [Painting](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Painting)
