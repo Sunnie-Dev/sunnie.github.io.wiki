@@ -6,6 +6,7 @@
 # 3d Animation
 * [Character Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Character-Models)
 * [Rigged Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Rigged-Models)
+* [Animate and Lip Synch Models](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Lip-Synch)
 
 # Social Media
 * [Vector Art](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
