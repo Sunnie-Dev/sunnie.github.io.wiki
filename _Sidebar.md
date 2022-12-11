@@ -11,7 +11,7 @@
 # Social Media
 * [Vector Art](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Vector-Art)
 * [Painting](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Painting)
-* [Painting](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/UX-Video)
+* [Campaign](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/UX-Video)
 
 # I.T. Dev
 ## Code Samples
