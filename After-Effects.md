@@ -6,4 +6,4 @@ After effects
 [Hot Pink Bunnies](https://youtu.be/z6j8-RBN8ZM)
 
 # Instagram Post
-[Mindful Mediation](https://youtu.be/3VxcQaJn41g)
+[Mindful Meditation](https://youtu.be/3VxcQaJn41g)
