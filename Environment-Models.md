@@ -5,3 +5,8 @@
 ![Living room 1 - Maya](https://user-images.githubusercontent.com/66528314/206886155-5bc07315-c042-4384-887c-7197a35293eb.PNG)
 ![Living room 2 - Maya](https://user-images.githubusercontent.com/66528314/206886157-0d764054-3e27-497c-8adb-b1dcf2f5376e.PNG)
 * MedBay Ambient Occulusion![Ambient Occulsion Final 1](https://user-images.githubusercontent.com/66528314/206886218-c68cb8d2-175b-429b-bc2e-55c8b87e8f01.png)
+![Ambient Occulsion MedBay_Final](https://user-images.githubusercontent.com/66528314/208270637-dbc1b0ca-39cd-4c4a-a55f-9ad7a9cb1a22.png)
+
+* MedBay Shot 2 Ambient Occlusion Final![Ambient Occulsion MedBay_Final](https://user-images.githubusercontent.com/66528314/208270637-dbc1b0ca-39cd-4c4a-a55f-9ad7a9cb1a22.png)
+* MedBay Beauty Shot![Beauty MedBay Final_](https://user-images.githubusercontent.com/66528314/208270644-7ec414f2-095f-4889-bd00-2ab4af5ce03e.jpg)
+* MedBay Final with Occlusion![MedBady FInal REnder with Occulsion](https://user-images.githubusercontent.com/66528314/208270655-2f8eb73d-36c0-490c-8233-31b8d1e8ec74.png)
