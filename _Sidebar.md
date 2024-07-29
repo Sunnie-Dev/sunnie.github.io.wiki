@@ -1,6 +1,5 @@
 # Writing Samples 
 * [Technology](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/Technology-Writing-Samples)
-* [Books and Media]
 * [ Grants](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
 # Animation Samples
 * [After Effects](https://github.com/Sunnie-Dev/sunnie.github.io/wiki/After-Effects)
