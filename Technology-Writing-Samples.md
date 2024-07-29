@@ -5,5 +5,5 @@
 
 ### Media
 
-* [Sci-Fi Book Review](https://forums.onlinebookclub.org/viewtopic.php?f=114&t=95328&p=1089804#p1089804) 
+* [Chip's World Complex 31](https://forums.onlinebookclub.org/viewtopic.php?f=114&t=95328&p=1089804#p1089804) 
 * [SuperHighway : Feyman](https://forums.onlinebookclub.org/viewtopic.php?f=114&t=98391&p=1109925#p1109925)
